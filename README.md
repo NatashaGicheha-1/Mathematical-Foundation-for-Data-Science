@@ -181,9 +181,12 @@ Understanding the mathematics behind Data Science allows me to:
 
 ---
 
-## Projects done that include math
-- Mau Forest Data Analysis
-- 2027 Election Analysis
+## Projects done
+|Project|Description|
+|-------------|------------|
+| Mau Forest Data Analysis | Impact of population on forest loss in Mau Forest, Kenya using Machine Learning and Mathematical Modelling Approach. https://github.com/NatashaGicheha-1/Mau-Forest-Loss-Analysis |
+| 2027 Kenya Election Analysis |Can a viral campaign message sway an election? This MATLAB-based social network simulation models 2,000 voters and 12,681 connections to reveal how trust, influence, and virality drive political information spread in Kenya's 2027 election. https://github.com/NatashaGicheha-1/2027-Kenya-Election-Analysis|
+| Social Media Influence Analysis |Agent-based MATLAB simulation of how information spreads on a real Facebook network (4,039 users), testing the effect of user trust and content virality on reach. https://github.com/NatashaGicheha-1/Social-Media-Influence-Analysis|
 
 ## 🤓 Goals
 |Current Goals|Future Goals|
@@ -203,34 +206,37 @@ Understanding the mathematics behind Data Science allows me to:
   ||1|1|Created Differential Equations Repository with a detailed README file.|
   |||2|Wrote down learning experience and topics I covered in Numerical Analysis.|
   |||3|Modified Differential Equations Repository to Mathematics in Data Science and Analytics.|
-  ||2|4|Planned what Mathematics in Data Science and Analytics will entail in README file. Find out more on MATLAB.|
+  |||4|Planned what Mathematics in Data Science and Analytics will entail in README file. Find out more on MATLAB.|
   |||5|Theory on Introduction to Optimization Techniques.|
   |||6|Review on Introduction.|
-  ||3|7|Learnt topic 2-Model, Did a quiz on Introduction and Model for better understanding.|
-  |||8|Learning Linear Programing.|
-  |18/09/26||9|Discrete Random Variables;Probability and Statistics 2.|
-  |20/09/26|4|10|Studied on Continuous Random Variables and Mixed Application Questions ; Probability and Statistics 2.|
-  |21/09/26||11|Studied on Mean & Variance for Discrete Probability Distributions ; Probability and Statistics 2.|
-  |22/09/26||12|Recap on Mean & Variance... , Practiced Graphical Solutions to Linear Programming (L.P) Problem ; Optimization Techniques.|
-  |23/09/26|5|13|Started on Analytical and Computational Foundation. Uploaded MATLAB files used(Continuous Progress).|
-  |28/09/26||14|Quiz on: Discrete Random Variables, Continuous Random Variables, Expected Value & Variance for Discrete Probability Distribution, Discrete Distributions: Bernoulli, Binomial and Poisson |
-  |03/10/26||15|Optimization Techniques; Practice on Formulating Linear Programming Problem (LPP), Simplex Iteration, Solving LPP using Graphs|
-  |05/10/26|6|16|Analytical and Computational Foundation; Practical Practice Questions|
-  |06/10/26||17|Overview on content covered in Probability and Statistics 2|
-  |07/10/26||18|2nd attempt at Practice 2 ; Probability and Statistics 2 , scored 14/20 (yikes)|
-  |08/10/26|7|19|Overview on Practice 2 ; Probability and Statistics 2 , Optimization techniques|
-  |15/10/26||20|Its been so long!!!!!!, Probability and Statistics 2, Revision on Quiz 1, Goal = score everything in Midsem|
-  |17/10/26||21|Midsem Exam preparation;Practice 4; All topics; Probability and Statistics 2|
-  |18/10/26|8|22|Overview on Practice 4; Recap on formulas used in all topics, Found out how topics learnt are applicable to DSA; Probability and Statistics 2, Assignment and Quiz Revision ; Analytical and Computational Foundation.|
-  |23/10/26||23|Math Project, 2027 Election Campaign, matlab-code|
-  |24/10/2026||24|Finalised on Math Project; pushed:code, dataset used and visuals. wrote readme file and what the project is about|
-  |25/10/26|9|25|Midsem Revision, Optimization techniques, theory part|
-  |26/10/26||26|Midsem Revision, Optimization techniques, Theory + Questions|
-  |27/10/26||27|Briefly revised for Optimization techniques and Data Structures and Algorithms before exam, Midsem Exam: Optimization techniques , Data Structures and Algorithms|
-  |28/10/26|10|28|Matlab introduction - Explaining what MATLAB is in simple terms, Uses of MATLAB with explanation|
-  |30/10/26||29|"!MTH1060 Assignment, Consider if this project is fulfilling its main objective", Add file on Matlab introduction and review of the work, Learnt Similarities and Differences between Matlab and C++ and added it to file|
+  |||7|Learning Linear Programing.|
+  |18/09/26|2|8|Discrete Random Variables;Probability and Statistics 2.|
+  |20/09/26||9|Studied on Continuous Random Variables and Mixed Application Questions ; Probability and Statistics 2.|
+  |21/09/26||10|Studied on Mean & Variance for Discrete Probability Distributions ; Probability and Statistics 2.|
+  |22/09/26||11|Recap on Mean & Variance... , Practiced Graphical Solutions to Linear Programming (L.P) Problem ; Optimization Techniques.|
+  |23/09/26||12|Started on Analytical and Computational Foundation. Uploaded MATLAB files used(Continuous Progress).|
+  |28/09/26||13|Quiz on: Discrete Random Variables, Continuous Random Variables, Expected Value & Variance for Discrete Probability Distribution, Discrete Distributions: Bernoulli, Binomial and Poisson |
+  |03/10/26||14|Optimization Techniques; Practice on Formulating Linear Programming Problem (LPP), Simplex Iteration, Solving LPP using Graphs|
+  |05/10/26|3|15|Analytical and Computational Foundation; Practical Practice Questions|
+  |06/10/26||16|Overview on content covered in Probability and Statistics 2|
+  |07/10/26||17|2nd attempt at Practice 2 ; Probability and Statistics 2 , scored 14/20 (yikes)|
+  |08/10/26||18|Overview on Practice 2 ; Probability and Statistics 2 , Optimization techniques|
+  |15/10/26||19|Its been so long!!!!!!, Probability and Statistics 2, Revision on Quiz 1, Goal = score everything in Midsem|
+  |17/10/26||20|Midsem Exam preparation;Practice 4; All topics; Probability and Statistics 2|
+  |18/10/26||21|Overview on Practice 4; Recap on formulas used in all topics, Found out how topics learnt are applicable to DSA; Probability and Statistics 2, Assignment and Quiz Revision ; Analytical and Computational Foundation.|
+  |23/10/26|4|22|Math Project, 2027 Election Campaign, matlab-code|
+  |24/10/2026||23|Finalised on Math Project; pushed:code, dataset used and visuals. wrote readme file and what the project is about|
+  |25/10/26||24|Midsem Revision, Optimization techniques, theory part|
+  |26/10/26||25|Midsem Revision, Optimization techniques, Theory + Questions|
+  |27/10/26||26|Briefly revised for Optimization techniques and Data Structures and Algorithms before exam, Midsem Exam: Optimization techniques , Data Structures and Algorithms|
+  |28/10/26||27|Matlab introduction - Explaining what MATLAB is in simple terms, Uses of MATLAB with explanation|
+  |30/10/26||28|"!MTH1060 Assignment, Consider if this project is fulfilling its main objective", Add file on Matlab introduction and review of the work, Learnt Similarities and Differences between Matlab and C++ and added it to file|
+  |31/11/26|5|29|Optimization Techniques: Quiz 2 Preparation. Topics: Non Linear Programming and Karush Kuhn tucker conditions.|
+  |01/12/26||30|Optimization Techniques: Quiz 2 done, Group Work-very little contribution, work hard for final exams|
+  |02/12/26||31|Optimization Techniques: Update in README file, Quiz 2 Revision and Non Linear Programming Overview|
   |||||
-  |||||
+
+  - What have I been doing in November?
 ---
 
 * **🎯Great mathematicians are not those who never struggle, but those who keep solving one problem at a time.🎯**
