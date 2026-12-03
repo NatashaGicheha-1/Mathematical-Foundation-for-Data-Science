@@ -233,8 +233,8 @@ Understanding the mathematics behind Data Science allows me to:
   |30/10/26||28|"!MTH1060 Assignment, Consider if this project is fulfilling its main objective", Add file on Matlab introduction and review of the work, Learnt Similarities and Differences between Matlab and C++ and added it to file|
   |31/11/26|5|29|Optimization Techniques: Quiz 2 Preparation. Topics: Non Linear Programming and Karush Kuhn tucker conditions.|
   |01/12/26||30|Optimization Techniques: Quiz 2 done, Group Work-very little contribution, work hard for final exams|
-  |02/12/26||31|Optimization Techniques: Update in README file, Quiz 2 Revision and Non Linear Programming Overview|
-  |||||
+  |02/12/26||31|Optimization Techniques: Update in README file, Planned to do: Quiz 2 Revision and Non Linear Programming Overview|
+  |03/12/26||32|Analytical and Computational Foundation: Uploaded some MATLAB Scripts written in class. Optimization Techniques: Quiz 2 Revision |
 
   - What have I been doing in November?
 ---
