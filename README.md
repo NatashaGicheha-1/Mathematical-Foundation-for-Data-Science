@@ -235,7 +235,7 @@ Understanding the mathematics behind Data Science allows me to:
   |01/12/26||30|Optimization Techniques: Quiz 2 done, Group Work-very little contribution, work hard for final exams|
   |02/12/26||31|Optimization Techniques: Update in README file, Planned to do: Quiz 2 Revision and Non Linear Programming Overview|
   |03/12/26||32|Analytical and Computational Foundation: Uploaded some MATLAB Scripts written in class. Optimization Techniques: Quiz 2 Revision |
-
+  |04/12/26||33|Removed spam followers, Optimization Techniques: Review of Quiz 2 |
   - What have I been doing in November?
 ---
 
@@ -245,41 +245,25 @@ Understanding the mathematics behind Data Science allows me to:
 ----
 
 ## 📂 Repository Structure
-### Current
-```text
-Mathematical-Foundations-for-Data-Science/
-│
-├── Numerical Analysis.docs
-│
-├── Optimization Techniques.md
-│
-├── Analytical and Computational Foundation
-│   
-```
 
-### Future
 ```text
-Mathematical-Foundations-for-Data-Science/
+├── Course/
 │
-├── 01-College-Algebra/
+└── Probability and Statistics 2/
 │   ├── Content
 │   ├── Application
 │
-├── 02-Linear-Algebra/
+└── Analytical and Computational Foundation/
 │
-├── 03-Discrete-Mathematics/
+└── Optimization Techniques/
 │
-├── 04-Calculus/
+└──  Numerical Analysis/
 │
-├── 05-Differential-Equations/
+├──Projects/
 │
-├── 06-Numerical-Analysis/
+└── Social Media Influence Analysis
 │
-├── Projects/
-│
-├── Resources/
-│
-└── README.md
+README.md
 ```
 
 -----------
