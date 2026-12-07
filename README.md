@@ -236,6 +236,7 @@ Understanding the mathematics behind Data Science allows me to:
   |02/12/26||31|Optimization Techniques: Update in README file, Planned to do: Quiz 2 Revision and Non Linear Programming Overview|
   |03/12/26||32|Analytical and Computational Foundation: Uploaded some MATLAB Scripts written in class. Optimization Techniques: Quiz 2 Revision |
   |04/12/26||33|Removed spam followers, Optimization Techniques: Review of Quiz 2 |
+  |07/12/26||34|Revising for End Semester Exam: Otimization Techniques|
   - What have I been doing in November?
 ---
 
